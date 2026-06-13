@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ghspy"
-version = "0.1.1"
+version = "0.1.2"
 description = "GitHub OSINT tool — extract intelligence from any GitHub user profile"
 readme = "README.md"
 license = "MIT"
