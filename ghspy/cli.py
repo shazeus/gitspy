@@ -33,6 +33,7 @@ def cli(ctx, token):
 @click.pass_context
 def scan(ctx, username, as_json):
     """Full OSINT scan of a GitHub user."""
+    ctx.obj["client"].json_errors = as_json
     analyzer = UserAnalyzer(ctx.obj["client"], username)
 
     if as_json:
