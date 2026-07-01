@@ -95,6 +95,7 @@ Every command supports `--json-output` for piping to other tools:
 ```bash
 ghspy scan user --json-output | jq '.emails'
 ghspy scan user --json-output | jq '.timezone.estimated_timezone'
+ghspy rate-limit --json-output | jq '.remaining'
 ```
 
 ## How It Works
